@@ -1,0 +1,7 @@
+{
+  "name": "portal_berita",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
